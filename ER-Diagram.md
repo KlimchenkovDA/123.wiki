@@ -1,0 +1,1 @@
+[Файл](https://1drv.ms/x/s!AlSI1B0gZLYqmMVQNuKlzcaVMYhvHQ)
